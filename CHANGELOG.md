@@ -10,6 +10,10 @@ notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.3.5] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.3.4] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -102,7 +106,8 @@ notes of the version's GitHub Release.
   ESLint, tests on Node 22 and 24, store checks and Docker build on pull requests) and
   UI-driven releases.
 
-[Unreleased]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.5...HEAD
+[1.3.5]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.4...v1.3.5
 [1.3.4]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.3...v1.3.4
 [1.3.3]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.2...v1.3.3
 [1.3.2]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.1...v1.3.2
