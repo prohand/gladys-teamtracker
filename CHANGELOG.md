@@ -10,6 +10,8 @@ notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.3.6] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -110,7 +112,8 @@ notes of the version's GitHub Release.
   ESLint, tests on Node 22 and 24, store checks and Docker build on pull requests) and
   UI-driven releases.
 
-[Unreleased]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.5...HEAD
+[Unreleased]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.6...HEAD
+[1.3.6]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.5...v1.3.6
 [1.3.5]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.4...v1.3.5
 [1.3.4]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.3...v1.3.4
 [1.3.3]: https://github.com/prohand/gladys-teamtracker/compare/v1.3.2...v1.3.3
