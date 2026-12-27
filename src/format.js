@@ -7,6 +7,8 @@
 // picks from (English when the reader's language is none of them).
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from './dateFormatter.js';
+
 /** Every language this integration writes, English first (the fallback). */
 export const LANGUAGES = ['en', 'fr', 'de', 'es'];
 
@@ -85,7 +87,7 @@ export function formatKickoff(iso, language, timezone) {
   if (Number.isNaN(date.getTime())) {
     return '';
   }
-  return new Intl.DateTimeFormat(LOCALES[language] ?? LOCALES.en, {
+  return dateFormatter(LOCALES[language] ?? LOCALES.en, {
     weekday: 'short',
     day: 'numeric',
     month: 'short',
